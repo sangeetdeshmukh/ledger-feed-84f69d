@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>The AI Ledger</title>
+    <link>https://sangeetdeshmukh.github.io/ledger-feed-84f69d/</link>
+    <atom:link href="https://sangeetdeshmukh.github.io/ledger-feed-84f69d/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Daily AI intelligence, read by Maya and Adam. Private feed.</description>
+    <language>en-in</language>
+    <lastBuildDate>Fri, 11 Dec 2026 23:19:21 +0000</lastBuildDate>
+    <itunes:author>The AI Ledger</itunes:author>
+    <itunes:image href="https://sangeetdeshmukh.github.io/ledger-feed-84f69d/cover.jpg"/>
+    <image><url>https://sangeetdeshmukh.github.io/ledger-feed-84f69d/cover.jpg</url><title>The AI Ledger</title><link>https://sangeetdeshmukh.github.io/ledger-feed-84f69d/</link></image>
+    <itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>12 Dec: Nvidia Offers To Own Its Chips</title>
+      <description>Nvidia offers to keep ownership of its chips at smaller overseas clouds and track their end users. Also: Nscale pauses a West Virginia campus built for Anthropic, and DeepSeek weighs a Shanghai IPO.</description>
+      <itunes:summary>Nvidia offers to keep ownership of its chips at smaller overseas clouds and track their end users. Also: Nscale pauses a West Virginia campus built for Anthropic, and DeepSeek weighs a Shanghai IPO.</itunes:summary>
+      <pubDate>Fri, 11 Dec 2026 23:19:21 +0000</pubDate>
+      <guid isPermaLink="false">ai-ledger-2026-12-12</guid>
+      <enclosure url="https://sangeetdeshmukh.github.io/ledger-feed-84f69d/episodes/ai-ledger-2026-12-12.mp3" length="7258362" type="audio/mpeg"/>
+      <itunes:duration>453</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>11 Dec: AI Hacking Scales Faster Than Defenders</title>
+      <description>AI-assisted hacking has surged roughly a hundredfold since July, with thousands of victims undisclosed. Also: Nvidia&#x27;s late filing flags possible export fines, and the UK probes Meta over blocking rival agents on WhatsApp.</description>
+      <itunes:summary>AI-assisted hacking has surged roughly a hundredfold since July, with thousands of victims undisclosed. Also: Nvidia&#x27;s late filing flags possible export fines, and the UK probes Meta over blocking rival agents on WhatsApp.</itunes:summary>
+      <pubDate>Thu, 10 Dec 2026 23:23:06 +0000</pubDate>
+      <guid isPermaLink="false">ai-ledger-2026-12-11</guid>
+      <enclosure url="https://sangeetdeshmukh.github.io/ledger-feed-84f69d/episodes/ai-ledger-2026-12-11.mp3" length="7115422" type="audio/mpeg"/>
+      <itunes:duration>444</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>10 Dec: Microsoft Wants an AI Stop Button</title>
+      <description>Microsoft asks Congress for power to halt dangerous AI releases while Anthropic bans Claude from code-breaking research. Also: Broadcom&#x27;s AI chip sales jump 245%, and OpenRouter tokens are up 25-fold.</description>
+      <itunes:summary>Microsoft asks Congress for power to halt dangerous AI releases while Anthropic bans Claude from code-breaking research. Also: Broadcom&#x27;s AI chip sales jump 245%, and OpenRouter tokens are up 25-fold.</itunes:summary>
+      <pubDate>Wed, 09 Dec 2026 23:19:58 +0000</pubDate>
+      <guid isPermaLink="false">ai-ledger-2026-12-10</guid>
+      <enclosure url="https://sangeetdeshmukh.github.io/ledger-feed-84f69d/episodes/ai-ledger-2026-12-10.mp3" length="7277995" type="audio/mpeg"/>
+      <itunes:duration>454</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Wed 9 Dec: Nvidia&#x27;s China Exposure Becomes Indictment</title>
+      <description>Nvidia&#x27;s China exposure moves from hearings to a federal indictment over Megaspeed. Also: OpenAI, Microsoft and Nvidia pledge portable agent context, and California and Slotkin propose AI pause powers.</description>
+      <itunes:summary>Nvidia&#x27;s China exposure moves from hearings to a federal indictment over Megaspeed. Also: OpenAI, Microsoft and Nvidia pledge portable agent context, and California and Slotkin propose AI pause powers.</itunes:summary>
+      <pubDate>Tue, 08 Dec 2026 23:20:04 +0000</pubDate>
+      <guid isPermaLink="false">ai-ledger-2026-12-09</guid>
+      <enclosure url="https://sangeetdeshmukh.github.io/ledger-feed-84f69d/episodes/ai-ledger-2026-12-09.mp3" length="8131495" type="audio/mpeg"/>
+      <itunes:duration>508</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>8 Dec: NSA Weighs Curbs on AI Code-Breaking</title>
+      <description>The NSA is weighing clearances and first-look rights over AI labs&#x27; cryptography research. Also: Taiwan joins the probe into smuggled AI servers, and an audit finds benchmark graders reject thirty percent of valid answers.</description>
+      <itunes:summary>The NSA is weighing clearances and first-look rights over AI labs&#x27; cryptography research. Also: Taiwan joins the probe into smuggled AI servers, and an audit finds benchmark graders reject thirty percent of valid answers.</itunes:summary>
+      <pubDate>Mon, 07 Dec 2026 23:19:17 +0000</pubDate>
+      <guid isPermaLink="false">ai-ledger-2026-12-08</guid>
+      <enclosure url="https://sangeetdeshmukh.github.io/ledger-feed-84f69d/episodes/ai-ledger-2026-12-08.mp3" length="7687186" type="audio/mpeg"/>
+      <itunes:duration>480</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Mon 7 Dec: Labs confirm AI found encryption flaws</title>
+      <description>The labs confirm their own unreleased models found the cryptography flaws behind the NSA warning. Also: a Claude Code insider theft at a Danish startup and a study of silent instruction overrides.</description>
+      <itunes:summary>The labs confirm their own unreleased models found the cryptography flaws behind the NSA warning. Also: a Claude Code insider theft at a Danish startup and a study of silent instruction overrides.</itunes:summary>
+      <pubDate>Sun, 06 Dec 2026 23:21:04 +0000</pubDate>
+      <guid isPermaLink="false">ai-ledger-2026-12-07</guid>
+      <enclosure url="https://sangeetdeshmukh.github.io/ledger-feed-84f69d/episodes/ai-ledger-2026-12-07.mp3" length="8776022" type="audio/mpeg"/>
+      <itunes:duration>548</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Sun 6 Dec: OpenAI Swaps Users for Revenue</title>
+      <description>OpenAI makes revenue its north star as sales stall about twenty percent below target. Also: the EU readies first AI Act cases, and Nvidia admits control failures.</description>
+      <itunes:summary>OpenAI makes revenue its north star as sales stall about twenty percent below target. Also: the EU readies first AI Act cases, and Nvidia admits control failures.</itunes:summary>
+      <pubDate>Sat, 05 Dec 2026 23:20:20 +0000</pubDate>
+      <guid isPermaLink="false">ai-ledger-2026-12-06</guid>
+      <enclosure url="https://sangeetdeshmukh.github.io/ledger-feed-84f69d/episodes/ai-ledger-2026-12-06.mp3" length="8413191" type="audio/mpeg"/>
+      <itunes:duration>525</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>5 Dec: DeepSeek Gates Its Best Open Models</title>
+      <description>DeepSeek writes a release gate for its frontier open-weight models. Also: six U.S. labs face a 31 December audit deadline, and exploit attempts on AI systems jumped 800%.</description>
+      <itunes:summary>DeepSeek writes a release gate for its frontier open-weight models. Also: six U.S. labs face a 31 December audit deadline, and exploit attempts on AI systems jumped 800%.</itunes:summary>
+      <pubDate>Fri, 04 Dec 2026 23:19:56 +0000</pubDate>
+      <guid isPermaLink="false">ai-ledger-2026-12-05</guid>
+      <enclosure url="https://sangeetdeshmukh.github.io/ledger-feed-84f69d/episodes/ai-ledger-2026-12-05.mp3" length="7349896" type="audio/mpeg"/>
+      <itunes:duration>459</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>4 Dec: AI Code-Breaking Jolts Bitcoin, Encryption</title>
+      <description>AI code-breaking fears push eight tech giants behind urgent post-quantum upgrades and send Bitcoin down about fourteen percent. Also: Cognition raises over three billion dollars at a seventy-eight billion dollar valuation, and senators move towards subpoenas for Nvidia&#x27;s board.</description>
+      <itunes:summary>AI code-breaking fears push eight tech giants behind urgent post-quantum upgrades and send Bitcoin down about fourteen percent. Also: Cognition raises over three billion dollars at a seventy-eight billion dollar valuation, and senators move towards subpoenas for Nvidia&#x27;s board.</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 23:20:09 +0000</pubDate>
+      <guid isPermaLink="false">ai-ledger-2026-12-04</guid>
+      <enclosure url="https://sangeetdeshmukh.github.io/ledger-feed-84f69d/episodes/ai-ledger-2026-12-04.mp3" length="7786645" type="audio/mpeg"/>
+      <itunes:duration>486</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Thu 3 Dec: Meta Leases Google&#x27;s AI Chips</title>
+      <description>Meta nears five-year leases for Google&#x27;s TPU chips, AWS brings Claude inside customers&#x27; own data centres, and Jeff Dean&#x27;s Discovery Loop raises a 1.2 billion dollar seed round.</description>
+      <itunes:summary>Meta nears five-year leases for Google&#x27;s TPU chips, AWS brings Claude inside customers&#x27; own data centres, and Jeff Dean&#x27;s Discovery Loop raises a 1.2 billion dollar seed round.</itunes:summary>
+      <pubDate>Wed, 02 Dec 2026 23:20:53 +0000</pubDate>
+      <guid isPermaLink="false">ai-ledger-2026-12-03</guid>
+      <enclosure url="https://sangeetdeshmukh.github.io/ledger-feed-84f69d/episodes/ai-ledger-2026-12-03.mp3" length="7519601" type="audio/mpeg"/>
+      <itunes:duration>469</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Wed 2 Dec: Amazon Goes Open-Weight With Ergo</title>
+      <description>Amazon releases Ergo, its first open-weight model, to win the inference price war. Also: OpenAI struggles to close its funding round, and AI breaches a hardened UK test network in every run.</description>
+      <itunes:summary>Amazon releases Ergo, its first open-weight model, to win the inference price war. Also: OpenAI struggles to close its funding round, and AI breaches a hardened UK test network in every run.</itunes:summary>
+      <pubDate>Tue, 01 Dec 2026 23:20:44 +0000</pubDate>
+      <guid isPermaLink="false">ai-ledger-2026-12-02</guid>
+      <enclosure url="https://sangeetdeshmukh.github.io/ledger-feed-84f69d/episodes/ai-ledger-2026-12-02.mp3" length="7950066" type="audio/mpeg"/>
+      <itunes:duration>496</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>1 Dec: Labs Ask To Be Slowed Down</title>
+      <description>Anthropic delays its next model and OpenAI proposes limits on its own pace. Also: AI shopping agents reached 55% of Black Friday merchants but under 1% of orders, and cryptographers form a disclosure group amid code-breaking rumours.</description>
+      <itunes:summary>Anthropic delays its next model and OpenAI proposes limits on its own pace. Also: AI shopping agents reached 55% of Black Friday merchants but under 1% of orders, and cryptographers form a disclosure group amid code-breaking rumours.</itunes:summary>
+      <pubDate>Mon, 30 Nov 2026 23:21:27 +0000</pubDate>
+      <guid isPermaLink="false">ai-ledger-2026-12-01</guid>
+      <enclosure url="https://sangeetdeshmukh.github.io/ledger-feed-84f69d/episodes/ai-ledger-2026-12-01.mp3" length="8106393" type="audio/mpeg"/>
+      <itunes:duration>506</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Mon 30 Nov: Chip access tightens in Washington</title>
+      <description>Washington and Nvidia both tighten who gets top chips. Also: agent orders hit 112 times last year&#x27;s level on Cyber Week, and a UK test finds agent safety monitors miss up to 23% of attacks.</description>
+      <itunes:summary>Washington and Nvidia both tighten who gets top chips. Also: agent orders hit 112 times last year&#x27;s level on Cyber Week, and a UK test finds agent safety monitors miss up to 23% of attacks.</itunes:summary>
+      <pubDate>Sun, 29 Nov 2026 23:20:35 +0000</pubDate>
+      <guid isPermaLink="false">ai-ledger-2026-11-30</guid>
+      <enclosure url="https://sangeetdeshmukh.github.io/ledger-feed-84f69d/episodes/ai-ledger-2026-11-30.mp3" length="8776917" type="audio/mpeg"/>
+      <itunes:duration>548</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Sun 29 Nov: Banned Blackwell racks surface in Shanghai</title>
+      <description>Banned Nvidia Blackwell racks turn up in Shanghai as loan collateral. Also: AI shoppers convert better but agents place just 0.4% of orders, and OpenAI countersues Apple.</description>
+      <itunes:summary>Banned Nvidia Blackwell racks turn up in Shanghai as loan collateral. Also: AI shoppers convert better but agents place just 0.4% of orders, and OpenAI countersues Apple.</itunes:summary>
+      <pubDate>Sat, 28 Nov 2026 23:20:18 +0000</pubDate>
+      <guid isPermaLink="false">ai-ledger-2026-11-29</guid>
+      <enclosure url="https://sangeetdeshmukh.github.io/ledger-feed-84f69d/episodes/ai-ledger-2026-11-29.mp3" length="7488673" type="audio/mpeg"/>
+      <itunes:duration>467</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>

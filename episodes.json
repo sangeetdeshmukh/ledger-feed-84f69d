@@ -1,0 +1,128 @@
+[
+ {
+  "date": "2026-12-12",
+  "file": "ai-ledger-2026-12-12.mp3",
+  "title": "12 Dec: Nvidia Offers To Own Its Chips",
+  "summary": "Nvidia offers to keep ownership of its chips at smaller overseas clouds and track their end users. Also: Nscale pauses a West Virginia campus built for Anthropic, and DeepSeek weighs a Shanghai IPO.",
+  "bytes": 7258362,
+  "seconds": 453,
+  "pubDate": "Fri, 11 Dec 2026 23:19:21 +0000"
+ },
+ {
+  "date": "2026-12-11",
+  "file": "ai-ledger-2026-12-11.mp3",
+  "title": "11 Dec: AI Hacking Scales Faster Than Defenders",
+  "summary": "AI-assisted hacking has surged roughly a hundredfold since July, with thousands of victims undisclosed. Also: Nvidia's late filing flags possible export fines, and the UK probes Meta over blocking rival agents on WhatsApp.",
+  "bytes": 7115422,
+  "seconds": 444,
+  "pubDate": "Thu, 10 Dec 2026 23:23:06 +0000"
+ },
+ {
+  "date": "2026-12-10",
+  "file": "ai-ledger-2026-12-10.mp3",
+  "title": "10 Dec: Microsoft Wants an AI Stop Button",
+  "summary": "Microsoft asks Congress for power to halt dangerous AI releases while Anthropic bans Claude from code-breaking research. Also: Broadcom's AI chip sales jump 245%, and OpenRouter tokens are up 25-fold.",
+  "bytes": 7277995,
+  "seconds": 454,
+  "pubDate": "Wed, 09 Dec 2026 23:19:58 +0000"
+ },
+ {
+  "date": "2026-12-09",
+  "file": "ai-ledger-2026-12-09.mp3",
+  "title": "Wed 9 Dec: Nvidia's China Exposure Becomes Indictment",
+  "summary": "Nvidia's China exposure moves from hearings to a federal indictment over Megaspeed. Also: OpenAI, Microsoft and Nvidia pledge portable agent context, and California and Slotkin propose AI pause powers.",
+  "bytes": 8131495,
+  "seconds": 508,
+  "pubDate": "Tue, 08 Dec 2026 23:20:04 +0000"
+ },
+ {
+  "date": "2026-12-08",
+  "file": "ai-ledger-2026-12-08.mp3",
+  "title": "8 Dec: NSA Weighs Curbs on AI Code-Breaking",
+  "summary": "The NSA is weighing clearances and first-look rights over AI labs' cryptography research. Also: Taiwan joins the probe into smuggled AI servers, and an audit finds benchmark graders reject thirty percent of valid answers.",
+  "bytes": 7687186,
+  "seconds": 480,
+  "pubDate": "Mon, 07 Dec 2026 23:19:17 +0000"
+ },
+ {
+  "date": "2026-12-07",
+  "file": "ai-ledger-2026-12-07.mp3",
+  "title": "Mon 7 Dec: Labs confirm AI found encryption flaws",
+  "summary": "The labs confirm their own unreleased models found the cryptography flaws behind the NSA warning. Also: a Claude Code insider theft at a Danish startup and a study of silent instruction overrides.",
+  "bytes": 8776022,
+  "seconds": 548,
+  "pubDate": "Sun, 06 Dec 2026 23:21:04 +0000"
+ },
+ {
+  "date": "2026-12-06",
+  "file": "ai-ledger-2026-12-06.mp3",
+  "title": "Sun 6 Dec: OpenAI Swaps Users for Revenue",
+  "summary": "OpenAI makes revenue its north star as sales stall about twenty percent below target. Also: the EU readies first AI Act cases, and Nvidia admits control failures.",
+  "bytes": 8413191,
+  "seconds": 525,
+  "pubDate": "Sat, 05 Dec 2026 23:20:20 +0000"
+ },
+ {
+  "date": "2026-12-05",
+  "file": "ai-ledger-2026-12-05.mp3",
+  "title": "5 Dec: DeepSeek Gates Its Best Open Models",
+  "summary": "DeepSeek writes a release gate for its frontier open-weight models. Also: six U.S. labs face a 31 December audit deadline, and exploit attempts on AI systems jumped 800%.",
+  "bytes": 7349896,
+  "seconds": 459,
+  "pubDate": "Fri, 04 Dec 2026 23:19:56 +0000"
+ },
+ {
+  "date": "2026-12-04",
+  "file": "ai-ledger-2026-12-04.mp3",
+  "title": "4 Dec: AI Code-Breaking Jolts Bitcoin, Encryption",
+  "summary": "AI code-breaking fears push eight tech giants behind urgent post-quantum upgrades and send Bitcoin down about fourteen percent. Also: Cognition raises over three billion dollars at a seventy-eight billion dollar valuation, and senators move towards subpoenas for Nvidia's board.",
+  "bytes": 7786645,
+  "seconds": 486,
+  "pubDate": "Thu, 03 Dec 2026 23:20:09 +0000"
+ },
+ {
+  "date": "2026-12-03",
+  "file": "ai-ledger-2026-12-03.mp3",
+  "title": "Thu 3 Dec: Meta Leases Google's AI Chips",
+  "summary": "Meta nears five-year leases for Google's TPU chips, AWS brings Claude inside customers' own data centres, and Jeff Dean's Discovery Loop raises a 1.2 billion dollar seed round.",
+  "bytes": 7519601,
+  "seconds": 469,
+  "pubDate": "Wed, 02 Dec 2026 23:20:53 +0000"
+ },
+ {
+  "date": "2026-12-02",
+  "file": "ai-ledger-2026-12-02.mp3",
+  "title": "Wed 2 Dec: Amazon Goes Open-Weight With Ergo",
+  "summary": "Amazon releases Ergo, its first open-weight model, to win the inference price war. Also: OpenAI struggles to close its funding round, and AI breaches a hardened UK test network in every run.",
+  "bytes": 7950066,
+  "seconds": 496,
+  "pubDate": "Tue, 01 Dec 2026 23:20:44 +0000"
+ },
+ {
+  "date": "2026-12-01",
+  "file": "ai-ledger-2026-12-01.mp3",
+  "title": "1 Dec: Labs Ask To Be Slowed Down",
+  "summary": "Anthropic delays its next model and OpenAI proposes limits on its own pace. Also: AI shopping agents reached 55% of Black Friday merchants but under 1% of orders, and cryptographers form a disclosure group amid code-breaking rumours.",
+  "bytes": 8106393,
+  "seconds": 506,
+  "pubDate": "Mon, 30 Nov 2026 23:21:27 +0000"
+ },
+ {
+  "date": "2026-11-30",
+  "file": "ai-ledger-2026-11-30.mp3",
+  "title": "Mon 30 Nov: Chip access tightens in Washington",
+  "summary": "Washington and Nvidia both tighten who gets top chips. Also: agent orders hit 112 times last year's level on Cyber Week, and a UK test finds agent safety monitors miss up to 23% of attacks.",
+  "bytes": 8776917,
+  "seconds": 548,
+  "pubDate": "Sun, 29 Nov 2026 23:20:35 +0000"
+ },
+ {
+  "date": "2026-11-29",
+  "file": "ai-ledger-2026-11-29.mp3",
+  "title": "Sun 29 Nov: Banned Blackwell racks surface in Shanghai",
+  "summary": "Banned Nvidia Blackwell racks turn up in Shanghai as loan collateral. Also: AI shoppers convert better but agents place just 0.4% of orders, and OpenAI countersues Apple.",
+  "bytes": 7488673,
+  "seconds": 467,
+  "pubDate": "Sat, 28 Nov 2026 23:20:18 +0000"
+ }
+]
