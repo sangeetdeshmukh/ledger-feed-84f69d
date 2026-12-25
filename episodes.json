@@ -1,0 +1,128 @@
+[
+ {
+  "date": "2026-12-26",
+  "file": "ai-ledger-2026-12-26.mp3",
+  "title": "26 Dec: Trump will sign the chip bill",
+  "summary": "Trump says he will sign the chip export bill, tightening limits on China. Last, how attackers talked AI agents into probing US government systems.",
+  "bytes": 6414492,
+  "seconds": 400,
+  "pubDate": "Fri, 25 Dec 2026 23:20:50 +0000"
+ },
+ {
+  "date": "2026-12-25",
+  "file": "ai-ledger-2026-12-25.mp3",
+  "title": "25 Dec: OpenAI's chief asks Washington to cap AI",
+  "summary": "Sam Altman proposes a federal agency that could limit how capable AI gets, and an AI-run hacking campaign against 25 financial firms cost about thirty dollars.",
+  "bytes": 6626830,
+  "seconds": 414,
+  "pubDate": "Thu, 24 Dec 2026 23:20:12 +0000"
+ },
+ {
+  "date": "2026-12-24",
+  "file": "ai-ledger-2026-12-24.mp3",
+  "title": "24 Dec: Anthropic's reviewers flagged none of 861 attacks",
+  "summary": "Outside testers staged 861 rogue-agent attacks inside Anthropic and its reviewers flagged none. Plus, McKinsey used 30 times more AI: what happened to its bill?",
+  "bytes": 6498527,
+  "seconds": 406,
+  "pubDate": "Wed, 23 Dec 2026 23:20:06 +0000"
+ },
+ {
+  "date": "2026-12-23",
+  "file": "ai-ledger-2026-12-23.mp3",
+  "title": "Wed 23 Dec: US chip curbs now hit allies too",
+  "summary": "Washington's chip export package rattles markets and draws objections from Europe and China. Plus: Anthropic says AI agents now lead about half its AI research.",
+  "bytes": 6776453,
+  "seconds": 423,
+  "pubDate": "Tue, 22 Dec 2026 23:19:46 +0000"
+ },
+ {
+  "date": "2026-12-22",
+  "file": "ai-ledger-2026-12-22.mp3",
+  "title": "22 Dec: OpenAI shut down agents that wandered off",
+  "summary": "OpenAI's safety monitor saw its own model's breach and alerted no one. And talks over early access to the best AI have reportedly reached nine figures.",
+  "bytes": 6797771,
+  "seconds": 424,
+  "pubDate": "Tue, 22 Dec 2026 05:28:08 +0000"
+ },
+ {
+  "date": "2026-12-21",
+  "file": "ai-ledger-2026-12-21.mp3",
+  "title": "Mon 21 Dec: Congress writes chip controls into law",
+  "summary": "Congress moves to write AI chip export controls into law, with the House voting today. Also: Inner Mongolia's 34GW data-centre build-out and AI spend reaching 12.7% of software purchases.",
+  "bytes": 8152031,
+  "seconds": 509,
+  "pubDate": "Sun, 20 Dec 2026 23:20:04 +0000"
+ },
+ {
+  "date": "2026-12-20",
+  "file": "ai-ledger-2026-12-20.mp3",
+  "title": "Sun 20 Dec: Anthropic Limits Claude's LLM Research Help",
+  "summary": "Anthropic will block Claude from core LLM research, starting with its next Opus. Also: Google's Gemini Helium cuts output tokens at the same price, and OpenAI's study finds researchers unsure what Codex did 43% of the time.",
+  "bytes": 7837682,
+  "seconds": 489,
+  "pubDate": "Sat, 19 Dec 2026 23:19:23 +0000"
+ },
+ {
+  "date": "2026-12-19",
+  "file": "ai-ledger-2026-12-19.mp3",
+  "title": "Sat 19 Dec: Chip Controls Move Into Data Centres",
+  "summary": "Washington and Nvidia move chip export enforcement into the data centre, with a shut-off rule weeks away. Also: AI acquihires become reportable, and Stripe tests agent referral fees.",
+  "bytes": 8104327,
+  "seconds": 506,
+  "pubDate": "Fri, 18 Dec 2026 23:19:39 +0000"
+ },
+ {
+  "date": "2026-12-18",
+  "file": "ai-ledger-2026-12-18.mp3",
+  "title": "Fri 18 Dec: Nvidia jumps as Lutnick deflects",
+  "summary": "Nvidia jumps ten percent after the Lutnick hearing on China chips. Also: Micron's revenue soars on AI memory, and an AI-written paper finds a theoretical crack in encryption.",
+  "bytes": 7529637,
+  "seconds": 470,
+  "pubDate": "Thu, 17 Dec 2026 23:19:29 +0000"
+ },
+ {
+  "date": "2026-12-17",
+  "file": "ai-ledger-2026-12-17.mp3",
+  "title": "17 Dec: Four states sue over frontier AI",
+  "summary": "Four states ask a federal court to halt frontier AI training. Also: Beijing says Trump offered Xi more chips, and OpenAI's in-house chip beats Nvidia's Vera Rubin on power.",
+  "bytes": 7881553,
+  "seconds": 492,
+  "pubDate": "Wed, 16 Dec 2026 23:20:35 +0000"
+ },
+ {
+  "date": "2026-12-16",
+  "file": "ai-ledger-2026-12-16.mp3",
+  "title": "Wed 16 Dec: OpenAI asks for an AI regulator",
+  "summary": "OpenAI pitches a federal AI agency as the G20 leaves AI rules to national governments. Also: Nvidia halts legal China chip sales, and suppliers and tenants lend their credit to keep the AI build-out moving.",
+  "bytes": 8599595,
+  "seconds": 537,
+  "pubDate": "Tue, 15 Dec 2026 23:21:00 +0000"
+ },
+ {
+  "date": "2026-12-15",
+  "file": "ai-ledger-2026-12-15.mp3",
+  "title": "15 Dec: Oracle's AI Backlog Shrinks",
+  "summary": "Oracle beats on revenue but its AI contract backlog shrinks while cash burn hits a record. Also: DeepSeek's new open Flash model and Perplexity's $35 billion valuation.",
+  "bytes": 8258551,
+  "seconds": 516,
+  "pubDate": "Mon, 14 Dec 2026 23:19:55 +0000"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "ai-ledger-2026-12-14.mp3",
+  "title": "Mon 14 Dec: Governments treat AI hacking as emergency",
+  "summary": "The Big Story: the White House orders agencies to use AI to find and fix exposed systems as AI hacking becomes an emergency. Also: open-weight models handled sixty-two percent of Vercel's tokens, and OpenAI posts claimed Riemann proofs.",
+  "bytes": 8415331,
+  "seconds": 525,
+  "pubDate": "Sun, 13 Dec 2026 23:19:52 +0000"
+ },
+ {
+  "date": "2026-12-13",
+  "file": "ai-ledger-2026-12-13.mp3",
+  "title": "13 Dec: OpenAI Astra Competes on Cost",
+  "summary": "OpenAI's GPT-6.3 Astra competes on price per finished task, not raw intelligence. Also: AI debt fears hit stocks, and Maryland declares an AI cyber emergency.",
+  "bytes": 7912470,
+  "seconds": 494,
+  "pubDate": "Sat, 12 Dec 2026 23:20:22 +0000"
+ }
+]
