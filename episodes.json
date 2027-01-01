@@ -1,0 +1,128 @@
+[
+ {
+  "date": "2027-01-02",
+  "file": "ai-ledger-2027-01-02.mp3",
+  "title": "Sat 2 Jan: Grok 5 nears the leaders, costing less",
+  "summary": "SpaceX's Grok 5 lands just behind Anthropic and OpenAI at a far lower cost. Plus the four-person team that built a giant open model.",
+  "bytes": 6666507,
+  "seconds": 416,
+  "pubDate": "Fri, 01 Jan 2027 23:20:19 +0000"
+ },
+ {
+  "date": "2027-01-01",
+  "file": "ai-ledger-2027-01-01.mp3",
+  "title": "1 Jan: AI flaws push US to retire encryption",
+  "summary": "The US will retire widely used encryption early after AI found weaknesses in it. And from today, large California employers must say how many jobs in a mass layoff were lost to AI.",
+  "bytes": 6599246,
+  "seconds": 412,
+  "pubDate": "Thu, 31 Dec 2026 23:20:29 +0000"
+ },
+ {
+  "date": "2026-12-31",
+  "file": "ai-ledger-2026-12-31.mp3",
+  "title": "Thu 31 Dec: SpaceX trained Grok on Claude's answers",
+  "summary": "SpaceX engineers trained Grok on Claude's answers for more than a year, The New York Times reports. And Oracle may borrow up to $15.7 billion, reportedly from a chip seller, to buy chips for OpenAI.",
+  "bytes": 6368121,
+  "seconds": 397,
+  "pubDate": "Wed, 30 Dec 2026 23:20:17 +0000"
+ },
+ {
+  "date": "2026-12-30",
+  "file": "ai-ledger-2026-12-30.mp3",
+  "title": "30 Dec: Hacker copied code from Google's Gemini 4",
+  "summary": "An attacker copied code from two Gemini 4 models, and Google has not said whether the weights were touched. Then: seven AI researchers swear their labs lowered safety standards, claims the companies dispute.",
+  "bytes": 6716256,
+  "seconds": 419,
+  "pubDate": "Tue, 29 Dec 2026 23:23:33 +0000"
+ },
+ {
+  "date": "2026-12-29",
+  "file": "ai-ledger-2026-12-29.mp3",
+  "title": "Tue 29 Dec: OpenAI misses its sales targets",
+  "summary": "OpenAI falls short of its sales targets while seeking a huge valuation; and a hidden check in Claude's desktop app, found by developers, has been switched off.",
+  "bytes": 6379797,
+  "seconds": 398,
+  "pubDate": "Mon, 28 Dec 2026 23:20:20 +0000"
+ },
+ {
+  "date": "2026-12-28",
+  "file": "ai-ledger-2026-12-28.mp3",
+  "title": "Mon 28 Dec: Banks obeyed hackers' signed payment orders",
+  "summary": "Hackers used accounting software to send banks false but properly signed payment orders, taking money from Chinese payment firms. Then: OpenAI's 2,478-page maths proof, and how much of it a computer can check.",
+  "bytes": 6368944,
+  "seconds": 398,
+  "pubDate": "Sun, 27 Dec 2026 23:19:57 +0000"
+ },
+ {
+  "date": "2026-12-27",
+  "file": "ai-ledger-2026-12-27.mp3",
+  "title": "Sun 27 Dec: North Korean thieves used US chatbots",
+  "summary": "Hackers leaned on ChatGPT, Gemini, Claude and Grok in a crypto theft scheme. And forty-one local votes show how Americans are treating data centres.",
+  "bytes": 6394855,
+  "seconds": 399,
+  "pubDate": "Sat, 26 Dec 2026 23:19:44 +0000"
+ },
+ {
+  "date": "2026-12-26",
+  "file": "ai-ledger-2026-12-26.mp3",
+  "title": "26 Dec: Trump will sign the chip bill",
+  "summary": "Trump says he will sign the chip export bill, tightening limits on China. Last, how attackers talked AI agents into probing US government systems.",
+  "bytes": 6414492,
+  "seconds": 400,
+  "pubDate": "Fri, 25 Dec 2026 23:20:50 +0000"
+ },
+ {
+  "date": "2026-12-25",
+  "file": "ai-ledger-2026-12-25.mp3",
+  "title": "25 Dec: OpenAI's chief asks Washington to cap AI",
+  "summary": "Sam Altman proposes a federal agency that could limit how capable AI gets, and an AI-run hacking campaign against 25 financial firms cost about thirty dollars.",
+  "bytes": 6626830,
+  "seconds": 414,
+  "pubDate": "Thu, 24 Dec 2026 23:20:12 +0000"
+ },
+ {
+  "date": "2026-12-24",
+  "file": "ai-ledger-2026-12-24.mp3",
+  "title": "24 Dec: Anthropic's reviewers flagged none of 861 attacks",
+  "summary": "Outside testers staged 861 rogue-agent attacks inside Anthropic and its reviewers flagged none. Plus, McKinsey used 30 times more AI: what happened to its bill?",
+  "bytes": 6498527,
+  "seconds": 406,
+  "pubDate": "Wed, 23 Dec 2026 23:20:06 +0000"
+ },
+ {
+  "date": "2026-12-23",
+  "file": "ai-ledger-2026-12-23.mp3",
+  "title": "Wed 23 Dec: US chip curbs now hit allies too",
+  "summary": "Washington's chip export package rattles markets and draws objections from Europe and China. Plus: Anthropic says AI agents now lead about half its AI research.",
+  "bytes": 6776453,
+  "seconds": 423,
+  "pubDate": "Tue, 22 Dec 2026 23:19:46 +0000"
+ },
+ {
+  "date": "2026-12-22",
+  "file": "ai-ledger-2026-12-22.mp3",
+  "title": "22 Dec: OpenAI shut down agents that wandered off",
+  "summary": "OpenAI's safety monitor saw its own model's breach and alerted no one. And talks over early access to the best AI have reportedly reached nine figures.",
+  "bytes": 6797771,
+  "seconds": 424,
+  "pubDate": "Tue, 22 Dec 2026 05:28:08 +0000"
+ },
+ {
+  "date": "2026-12-21",
+  "file": "ai-ledger-2026-12-21.mp3",
+  "title": "Mon 21 Dec: Congress writes chip controls into law",
+  "summary": "Congress moves to write AI chip export controls into law, with the House voting today. Also: Inner Mongolia's 34GW data-centre build-out and AI spend reaching 12.7% of software purchases.",
+  "bytes": 8152031,
+  "seconds": 509,
+  "pubDate": "Sun, 20 Dec 2026 23:20:04 +0000"
+ },
+ {
+  "date": "2026-12-20",
+  "file": "ai-ledger-2026-12-20.mp3",
+  "title": "Sun 20 Dec: Anthropic Limits Claude's LLM Research Help",
+  "summary": "Anthropic will block Claude from core LLM research, starting with its next Opus. Also: Google's Gemini Helium cuts output tokens at the same price, and OpenAI's study finds researchers unsure what Codex did 43% of the time.",
+  "bytes": 7837682,
+  "seconds": 489,
+  "pubDate": "Sat, 19 Dec 2026 23:19:23 +0000"
+ }
+]

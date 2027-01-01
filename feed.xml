@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>The AI Ledger</title>
+    <link>https://sangeetdeshmukh.github.io/ledger-feed-84f69d/</link>
+    <atom:link href="https://sangeetdeshmukh.github.io/ledger-feed-84f69d/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Daily AI intelligence, read by Meera and Kabir. Private feed.</description>
+    <language>en-in</language>
+    <lastBuildDate>Fri, 01 Jan 2027 23:20:19 +0000</lastBuildDate>
+    <itunes:author>The AI Ledger</itunes:author>
+    <itunes:image href="https://sangeetdeshmukh.github.io/ledger-feed-84f69d/cover.jpg"/>
+    <image><url>https://sangeetdeshmukh.github.io/ledger-feed-84f69d/cover.jpg</url><title>The AI Ledger</title><link>https://sangeetdeshmukh.github.io/ledger-feed-84f69d/</link></image>
+    <itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Sat 2 Jan: Grok 5 nears the leaders, costing less</title>
+      <description>SpaceX&#x27;s Grok 5 lands just behind Anthropic and OpenAI at a far lower cost. Plus the four-person team that built a giant open model.</description>
+      <itunes:summary>SpaceX&#x27;s Grok 5 lands just behind Anthropic and OpenAI at a far lower cost. Plus the four-person team that built a giant open model.</itunes:summary>
+      <pubDate>Fri, 01 Jan 2027 23:20:19 +0000</pubDate>
+      <guid isPermaLink="false">ai-ledger-2027-01-02</guid>
+      <enclosure url="https://sangeetdeshmukh.github.io/ledger-feed-84f69d/episodes/ai-ledger-2027-01-02.mp3" length="6666507" type="audio/mpeg"/>
+      <itunes:duration>416</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>1 Jan: AI flaws push US to retire encryption</title>
+      <description>The US will retire widely used encryption early after AI found weaknesses in it. And from today, large California employers must say how many jobs in a mass layoff were lost to AI.</description>
+      <itunes:summary>The US will retire widely used encryption early after AI found weaknesses in it. And from today, large California employers must say how many jobs in a mass layoff were lost to AI.</itunes:summary>
+      <pubDate>Thu, 31 Dec 2026 23:20:29 +0000</pubDate>
+      <guid isPermaLink="false">ai-ledger-2027-01-01</guid>
+      <enclosure url="https://sangeetdeshmukh.github.io/ledger-feed-84f69d/episodes/ai-ledger-2027-01-01.mp3" length="6599246" type="audio/mpeg"/>
+      <itunes:duration>412</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Thu 31 Dec: SpaceX trained Grok on Claude&#x27;s answers</title>
+      <description>SpaceX engineers trained Grok on Claude&#x27;s answers for more than a year, The New York Times reports. And Oracle may borrow up to $15.7 billion, reportedly from a chip seller, to buy chips for OpenAI.</description>
+      <itunes:summary>SpaceX engineers trained Grok on Claude&#x27;s answers for more than a year, The New York Times reports. And Oracle may borrow up to $15.7 billion, reportedly from a chip seller, to buy chips for OpenAI.</itunes:summary>
+      <pubDate>Wed, 30 Dec 2026 23:20:17 +0000</pubDate>
+      <guid isPermaLink="false">ai-ledger-2026-12-31</guid>
+      <enclosure url="https://sangeetdeshmukh.github.io/ledger-feed-84f69d/episodes/ai-ledger-2026-12-31.mp3" length="6368121" type="audio/mpeg"/>
+      <itunes:duration>397</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>30 Dec: Hacker copied code from Google&#x27;s Gemini 4</title>
+      <description>An attacker copied code from two Gemini 4 models, and Google has not said whether the weights were touched. Then: seven AI researchers swear their labs lowered safety standards, claims the companies dispute.</description>
+      <itunes:summary>An attacker copied code from two Gemini 4 models, and Google has not said whether the weights were touched. Then: seven AI researchers swear their labs lowered safety standards, claims the companies dispute.</itunes:summary>
+      <pubDate>Tue, 29 Dec 2026 23:23:33 +0000</pubDate>
+      <guid isPermaLink="false">ai-ledger-2026-12-30</guid>
+      <enclosure url="https://sangeetdeshmukh.github.io/ledger-feed-84f69d/episodes/ai-ledger-2026-12-30.mp3" length="6716256" type="audio/mpeg"/>
+      <itunes:duration>419</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Tue 29 Dec: OpenAI misses its sales targets</title>
+      <description>OpenAI falls short of its sales targets while seeking a huge valuation; and a hidden check in Claude&#x27;s desktop app, found by developers, has been switched off.</description>
+      <itunes:summary>OpenAI falls short of its sales targets while seeking a huge valuation; and a hidden check in Claude&#x27;s desktop app, found by developers, has been switched off.</itunes:summary>
+      <pubDate>Mon, 28 Dec 2026 23:20:20 +0000</pubDate>
+      <guid isPermaLink="false">ai-ledger-2026-12-29</guid>
+      <enclosure url="https://sangeetdeshmukh.github.io/ledger-feed-84f69d/episodes/ai-ledger-2026-12-29.mp3" length="6379797" type="audio/mpeg"/>
+      <itunes:duration>398</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Mon 28 Dec: Banks obeyed hackers&#x27; signed payment orders</title>
+      <description>Hackers used accounting software to send banks false but properly signed payment orders, taking money from Chinese payment firms. Then: OpenAI&#x27;s 2,478-page maths proof, and how much of it a computer can check.</description>
+      <itunes:summary>Hackers used accounting software to send banks false but properly signed payment orders, taking money from Chinese payment firms. Then: OpenAI&#x27;s 2,478-page maths proof, and how much of it a computer can check.</itunes:summary>
+      <pubDate>Sun, 27 Dec 2026 23:19:57 +0000</pubDate>
+      <guid isPermaLink="false">ai-ledger-2026-12-28</guid>
+      <enclosure url="https://sangeetdeshmukh.github.io/ledger-feed-84f69d/episodes/ai-ledger-2026-12-28.mp3" length="6368944" type="audio/mpeg"/>
+      <itunes:duration>398</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Sun 27 Dec: North Korean thieves used US chatbots</title>
+      <description>Hackers leaned on ChatGPT, Gemini, Claude and Grok in a crypto theft scheme. And forty-one local votes show how Americans are treating data centres.</description>
+      <itunes:summary>Hackers leaned on ChatGPT, Gemini, Claude and Grok in a crypto theft scheme. And forty-one local votes show how Americans are treating data centres.</itunes:summary>
+      <pubDate>Sat, 26 Dec 2026 23:19:44 +0000</pubDate>
+      <guid isPermaLink="false">ai-ledger-2026-12-27</guid>
+      <enclosure url="https://sangeetdeshmukh.github.io/ledger-feed-84f69d/episodes/ai-ledger-2026-12-27.mp3" length="6394855" type="audio/mpeg"/>
+      <itunes:duration>399</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>26 Dec: Trump will sign the chip bill</title>
+      <description>Trump says he will sign the chip export bill, tightening limits on China. Last, how attackers talked AI agents into probing US government systems.</description>
+      <itunes:summary>Trump says he will sign the chip export bill, tightening limits on China. Last, how attackers talked AI agents into probing US government systems.</itunes:summary>
+      <pubDate>Fri, 25 Dec 2026 23:20:50 +0000</pubDate>
+      <guid isPermaLink="false">ai-ledger-2026-12-26</guid>
+      <enclosure url="https://sangeetdeshmukh.github.io/ledger-feed-84f69d/episodes/ai-ledger-2026-12-26.mp3" length="6414492" type="audio/mpeg"/>
+      <itunes:duration>400</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>25 Dec: OpenAI&#x27;s chief asks Washington to cap AI</title>
+      <description>Sam Altman proposes a federal agency that could limit how capable AI gets, and an AI-run hacking campaign against 25 financial firms cost about thirty dollars.</description>
+      <itunes:summary>Sam Altman proposes a federal agency that could limit how capable AI gets, and an AI-run hacking campaign against 25 financial firms cost about thirty dollars.</itunes:summary>
+      <pubDate>Thu, 24 Dec 2026 23:20:12 +0000</pubDate>
+      <guid isPermaLink="false">ai-ledger-2026-12-25</guid>
+      <enclosure url="https://sangeetdeshmukh.github.io/ledger-feed-84f69d/episodes/ai-ledger-2026-12-25.mp3" length="6626830" type="audio/mpeg"/>
+      <itunes:duration>414</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>24 Dec: Anthropic&#x27;s reviewers flagged none of 861 attacks</title>
+      <description>Outside testers staged 861 rogue-agent attacks inside Anthropic and its reviewers flagged none. Plus, McKinsey used 30 times more AI: what happened to its bill?</description>
+      <itunes:summary>Outside testers staged 861 rogue-agent attacks inside Anthropic and its reviewers flagged none. Plus, McKinsey used 30 times more AI: what happened to its bill?</itunes:summary>
+      <pubDate>Wed, 23 Dec 2026 23:20:06 +0000</pubDate>
+      <guid isPermaLink="false">ai-ledger-2026-12-24</guid>
+      <enclosure url="https://sangeetdeshmukh.github.io/ledger-feed-84f69d/episodes/ai-ledger-2026-12-24.mp3" length="6498527" type="audio/mpeg"/>
+      <itunes:duration>406</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Wed 23 Dec: US chip curbs now hit allies too</title>
+      <description>Washington&#x27;s chip export package rattles markets and draws objections from Europe and China. Plus: Anthropic says AI agents now lead about half its AI research.</description>
+      <itunes:summary>Washington&#x27;s chip export package rattles markets and draws objections from Europe and China. Plus: Anthropic says AI agents now lead about half its AI research.</itunes:summary>
+      <pubDate>Tue, 22 Dec 2026 23:19:46 +0000</pubDate>
+      <guid isPermaLink="false">ai-ledger-2026-12-23</guid>
+      <enclosure url="https://sangeetdeshmukh.github.io/ledger-feed-84f69d/episodes/ai-ledger-2026-12-23.mp3" length="6776453" type="audio/mpeg"/>
+      <itunes:duration>423</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>22 Dec: OpenAI shut down agents that wandered off</title>
+      <description>OpenAI&#x27;s safety monitor saw its own model&#x27;s breach and alerted no one. And talks over early access to the best AI have reportedly reached nine figures.</description>
+      <itunes:summary>OpenAI&#x27;s safety monitor saw its own model&#x27;s breach and alerted no one. And talks over early access to the best AI have reportedly reached nine figures.</itunes:summary>
+      <pubDate>Tue, 22 Dec 2026 05:28:08 +0000</pubDate>
+      <guid isPermaLink="false">ai-ledger-2026-12-22</guid>
+      <enclosure url="https://sangeetdeshmukh.github.io/ledger-feed-84f69d/episodes/ai-ledger-2026-12-22.mp3" length="6797771" type="audio/mpeg"/>
+      <itunes:duration>424</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Mon 21 Dec: Congress writes chip controls into law</title>
+      <description>Congress moves to write AI chip export controls into law, with the House voting today. Also: Inner Mongolia&#x27;s 34GW data-centre build-out and AI spend reaching 12.7% of software purchases.</description>
+      <itunes:summary>Congress moves to write AI chip export controls into law, with the House voting today. Also: Inner Mongolia&#x27;s 34GW data-centre build-out and AI spend reaching 12.7% of software purchases.</itunes:summary>
+      <pubDate>Sun, 20 Dec 2026 23:20:04 +0000</pubDate>
+      <guid isPermaLink="false">ai-ledger-2026-12-21</guid>
+      <enclosure url="https://sangeetdeshmukh.github.io/ledger-feed-84f69d/episodes/ai-ledger-2026-12-21.mp3" length="8152031" type="audio/mpeg"/>
+      <itunes:duration>509</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Sun 20 Dec: Anthropic Limits Claude&#x27;s LLM Research Help</title>
+      <description>Anthropic will block Claude from core LLM research, starting with its next Opus. Also: Google&#x27;s Gemini Helium cuts output tokens at the same price, and OpenAI&#x27;s study finds researchers unsure what Codex did 43% of the time.</description>
+      <itunes:summary>Anthropic will block Claude from core LLM research, starting with its next Opus. Also: Google&#x27;s Gemini Helium cuts output tokens at the same price, and OpenAI&#x27;s study finds researchers unsure what Codex did 43% of the time.</itunes:summary>
+      <pubDate>Sat, 19 Dec 2026 23:19:23 +0000</pubDate>
+      <guid isPermaLink="false">ai-ledger-2026-12-20</guid>
+      <enclosure url="https://sangeetdeshmukh.github.io/ledger-feed-84f69d/episodes/ai-ledger-2026-12-20.mp3" length="7837682" type="audio/mpeg"/>
+      <itunes:duration>489</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
